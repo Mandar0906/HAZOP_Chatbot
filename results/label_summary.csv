@@ -1,0 +1,3 @@
+mode,answers,Correct (%),Partly correct (%),Contains invented item (%),Wrong (%)
+with_graph,25,80.0,12.0,0.0,8.0
+without_graph,25,4.0,0.0,88.0,8.0

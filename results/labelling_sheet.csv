@@ -1,0 +1,539 @@
+item,qid,question,answer,label_A,label_B,final
+1,Q13,Which safeguards are in place against high pressure in the reactor?,"**Safeguards**
+
+- **Pressure Relief System** – High‑capacity spring‑loaded pressure relief valves (PRVs) sized to vent excess steam/gas to the flare stack at the design set‑point (typically 10‑15 % above normal operating pressure).  
+- **Rupture Discs** – Back‑up burst discs in parallel with PRVs for rapid over‑pressure release if the valve fails to open.  
+- **High‑Pressure Interlock** – Pressure transmitters linked to the Distributed Control System (DCS) that trigger an automatic reactor feed shut‑down and isolation of upstream valves when pressure exceeds the high‑pressure alarm limit.  
+- **Emergency Depressurization (EDP) System** – Fast‑acting isolation valves and vent lines that can be manually or automatically opened to depressurize the reactor to a safe level.  
+- **Control‑Loop Pressure Governor** – Continuous modulation of the feed pump and steam/heat input to maintain reactor pressure within the design envelope.  
+- **Alarm & Operator Action** – Audible/visual high‑pressure alarms with defined operating procedures for immediate corrective actions.  
+- **Periodic Testing & Maintenance** – Routine functional testing of PRVs, rupture discs, and pressure instrumentation per API 520/521 standards to ensure reliability.",,,
+2,Q12,What is the consequence of excessive pressure in reactor R0301?,"**Consequences**  
+- **Rupture or over‑pressure failure of the reactor vessel** – leading to release of hot carbon‑disulfide/steam mixture.  
+- **Explosion or fire** if the released vapour contacts ignition sources or reacts with oxygen.  
+- **Loss of containment** causing downstream equipment (heat exchangers, pipelines) to be exposed to high‑temperature, high‑pressure streams, potentially resulting in secondary failures.  
+- **Process upset** – sudden drop in conversion, production loss, and possible formation of hazardous by‑products.  
+- **Personnel injury** from blast pressure, thermal radiation, or toxic CS₂ exposure.  
+- **Environmental impact** – release of CS₂ and sulfur compounds to the atmosphere.",,,
+3,Q10,Which safeguard covers a malfunction of heat exchanger E0302?,"**Safeguards**  
+- **Safety‑Instrumented System (SIS) – High‑Temperature Trip (SIL 2/3):** Monitors the outlet temperature of E0302; if it exceeds the setpoint, the SIS automatically closes the feed valve to the reactor and opens a vent to isolate the exchanger.  
+- **Temperature/Pressure Interlocks:** Local temperature and pressure switches on E0302 trigger an automatic shutdown of the feed pump and activate the reactor’s emergency depressurisation valve if abnormal conditions are detected.  
+- **Alarm & Operator Override:** A high‑temperature alarm is generated on the control room panel, prompting immediate operator action to isolate the exchanger and initiate cooling procedures.  
+- **Relief/Depressurisation System:** In the event of over‑pressure due to loss of heat transfer, the dedicated relief valve on E0302 vents excess vapour to a flare system, protecting downstream equipment.",,,
+4,Q06,What is the consequence of the reactor running too hot?,"**Consequences**  
+- **Thermal degradation of carbon‑disulfide (CS₂)** → formation of toxic H₂S, CO, CO₂ and solid carbon deposits, increasing pressure and corrosion risk.  
+- **Runaway reaction** → rapid exothermic polymerisation of CS₂ with methane, leading to over‑pressurisation and possible vessel rupture.  
+- **Loss of catalyst activity** – excessive temperature deactivates the catalyst, causing poor conversion and downstream upset.  
+- **Equipment damage** – overheating of reactor internals, seals and piping can cause cracking, leaks, and fire hazards.  
+- **Safety system activation** – high‑temperature trips may shut down feed, but can also cause sudden pressure transients.  
+
+**Safeguards**  
+- High‑temperature alarms and automatic shutdown interlocks.  
+- Redundant temperature sensors with diverter logic.  
+- Cooling water/steam flow control loops with minimum flow protection.  
+- Pressure relief devices sized for worst‑case over‑pressure from thermal runaway.  
+
+**Suggestions**  
+- Implement a predictive temperature trend monitoring system to detect drift before limits are reached.  
+- Periodic calibration and functional testing of temperature sensors and interlocks.  
+- Review and tighten operating limits based on updated kinetic data for CS₂ decomposition.  
+- Conduct a thermal runaway scenario analysis and update emergency response procedures.",,,
+5,Q03,What could cause the gas feed flow to the reactor to be lower than normal?,"**Causes**
+- Unintended malfunction of the control valve **FV-301**
+- Feed pump **P0301** has malfunctioned
+- Unintended closure of the upstream pipeline
+- Leakage from the upstream equipment **V0301/V0302**",,,
+6,O03,What happens if the level in the reactor gets too high?,"**Causes**  
+- Feed pump over‑rate or loss of downstream draw‑off (e.g., pump failure, valve stuck closed).  
+- Level‑transmitter drift or failure, causing the controller to think the level is lower than it actually is.  
+- Blockage or fouling of the reactor outlet or surge line, preventing normal liquid withdrawal.  
+
+**Consequences**  
+- **Liquid carry‑over** into the high‑temperature reaction zone → local quenching, hot‑spot formation, possible catalyst deactivation or runaway.  
+- **Over‑pressure** as the expanding vapor volume exceeds design limits → activation of relief devices, potential venting of toxic CS₂‑rich gases.  
+- **Reduced residence time** for the reaction, leading to off‑spec product and possible formation of hazardous intermediates (e.g., carbonyl sulfide).  
+- Mechanical stress on the reactor shell and internals, increasing risk of rupture or leakage.  
+
+**Safeguards**  
+- Redundant level transmitters (primary + backup) with high‑high alarm setpoints.  
+- Automatic high‑level shutdown (E‑stop) that trips feed pumps and opens a vent/relief line.  
+- Pressure‑relief valves sized for worst‑case vapor expansion from an over‑filled reactor.  
+- Interlocked surge‑tank or overflow drum that receives excess liquid if the reactor level exceeds a preset limit.  
+
+**Suggestions**  
+- Implement a dual‑sensor level control scheme with periodic calibration and self‑diagnostic checks.  
+- Add a fast‑acting level‑high alarm (audible and visual) with a defined operator response time (<30 s).  
+- Conduct routine inspection of outlet lines and surge drums to prevent blockages.  
+- Simulate over‑fill scenarios in the safety‑instrumented system (SIS) logic to verify correct trip sequencing.",,,
+7,Q14,What can cause low pressure in reactor R0301?,"**Causes**
+- Control valve FV-301 has malfunctioned or is closed  
+- Feed pump P0301 has malfunctioned  
+- Blockage or leakage of the upstream pipeline  
+- Leakage from the upstream equipment V0301/V0302  
+- Leakage from the reactor R0301",,,
+8,Q05,What safeguards exist if the gas feed is completely lost?,"**Consequences**  
+- Rapid drop in reactor temperature → possible solidification of carbon‑disulfide, fouling, and loss of reaction control.  
+- Over‑pressure in the feed line if residual gas expands into the reactor.  
+- Potential for uncontrolled cooling leading to thermal stress on reactor internals.  
+
+**Safeguards**  
+- **Feed‑loss detection**: High‑speed pressure and flow transmitters with a dedicated “Feed‑Loss” alarm set to trip at <5 % of design flow.  
+- **Automatic shutdown sequence**:  
+  - Immediate closure of the gas‑feed isolation valve (fast‑acting pneumatic actuator).  
+  - Initiation of the reactor quench system (steam or inert gas injection) to maintain temperature and prevent solidification.  
+- **Redundant feed sources**: Parallel natural‑gas supply lines with independent upstream pressure regulators; automatic switchover to backup line if primary line fails.  
+- **Pressure relief**: Relief valves and rupture disks sized for worst‑case pressure rise from rapid gas expansion or exothermic runaway.  
+- **Temperature control**: Redundant temperature sensors linked to the quench system; if temperature falls below a set point, the quench is activated.  
+- **Safety‑instrumented system (SIS)**: SIL‑2/3 logic that monitors feed flow, reactor temperature, and pressure; triggers safe‑stop and isolation actions on loss‑of‑feed.  
+- **Manual override**: Operator‑accessible emergency stop and manual valve actuation for rapid isolation or restart.  
+
+These safeguards together detect a complete loss of gas feed, isolate the feed line, and protect the reactor from temperature and pressure excursions.",,,
+9,Q15,Which alarm detects low reactor pressure?,"**Safeguards**  
+- **Low‑Pressure Alarm (LP Alarm)** – Triggered by the reactor pressure transmitter on R0301 when the measured pressure falls below the low‑pressure set‑point (typically set at a few percent below normal operating pressure).
+
+**Suggestions**  
+- Verify that the low‑pressure set‑point and alarm dead‑band are correctly configured and that the alarm is tested regularly during maintenance.",,,
+10,Q09,Why might the reactor temperature fall below its normal value?,"**Causes**
+- Control valve **FV-301** malfunctioned or is closed.  
+- Feed pump **P0301** has malfunctioned.  
+- Blockage or leakage of the upstream pipeline.  
+- Leakage from the upstream equipment **V0301/V0302**.  
+- Heat exchanger **E0302** has malfunctioned.",,,
+11,Q16,What is recommended to prevent leaks from reactor R0301?,"**Safeguards**  
+- **Double‑walled piping and vessel jackets** with continuous inter‑space pressure monitoring.  
+- **Pressure relief and venting** sized to handle worst‑case over‑pressure without exceeding design limits.  
+- **Leak detection system** (hydrocarbon‑specific sensors, IR cameras) covering all welds, flanges and seals, linked to the DCS alarm hierarchy.  
+- **Corrosion‑inhibiting coating** and cathodic protection on all carbon‑steel surfaces exposed to CS₂‑rich streams.  
+- **Routine non‑destructive testing (NDT)** (UT/RT, helium leak testing) on welds, gaskets and bolted joints during shutdowns.  
+
+**Suggestions**  
+- **Material upgrade**: Where feasible, replace carbon‑steel sections in the high‑temperature zone (>450 °C) with alloy‑steel or corrosion‑resistant lining to resist CS₂ attack.  
+- **Flange and gasket selection**: Use metal‑sealed (e.g., spiral wound) gaskets rated for CS₂ and high temperature; torque bolts to verified values with calibrated tools.  
+- **Enhanced monitoring**: Install real‑time temperature and vibration sensors on the reactor shell to detect abnormal thermal expansion that could stress seals.  
+- **Preventive maintenance program**: Define inspection intervals based on operating hours and corrosion rate data; include visual inspection, thickness gauging, and seal integrity checks.  
+- **Operator training**: Conduct regular HAZOP‑focused drills on leak identification, isolation procedures, and emergency shutdown (ESD) activation for R0301.  
+- **Secondary containment**: Provide a spill‑containment berm or drip tray beneath the reactor and associated piping to capture any minor leaks before they reach the environment.",,,
+12,Q11,What could make the reactor pressure rise too much?,"**Causes**  
+- **Feed temperature/heat input too high** – insufficient cooling or hotter-than‑design feed (e.g., methane‑rich gas at > 500 °C).  
+- **Loss of coolant flow or fouling** in the reactor cooling system.  
+- **Exothermic reaction runaway** – catalyst deactivation, upset in feed composition (higher CS₂ or H₂S), or loss of temperature control.  
+- **Blocked or partially closed pressure‑relief vent** (e.g., fouling, valve sticking).  
+- **Instrumentation failure** – pressure transmitter or controller stuck‑open, causing loss of automatic pressure reduction.  
+- **Sudden reduction of product withdrawal** (e.g., downstream blockage) leading to accumulation of gases.  
+- **Steam or purge gas over‑pressurization** entering the reactor.  
+
+**Consequences**  
+- Over‑pressure of the reactor shell → deformation, rupture, or burst.  
+- Release of hot CS₂‑rich vapour → fire, explosion, toxic H₂S formation.  
+- Damage to downstream equipment (heat exchangers, separators).  
+- Plant shutdown, environmental release, personnel injury.  
+
+**Safeguards**  
+- Pressure relief valves (PRVs) sized for worst‑case runaway scenario.  
+- Safety‑instrumented system (SIS) with high‑pressure shutdown set‑points (Safety Integrity Level appropriate).  
+- Redundant temperature and pressure transmitters with cross‑check logic.  
+- Automatic coolant flow interlock and temperature‑controlled cooling water supply.  
+- Bypass vent/flare system for emergency depressurization.  
+- Regular PRV testing and valve‑position monitoring.  
+
+**Suggestions**  
+- Conduct a detailed heat‑balance and dynamic simulation to verify relief capacity.  
+- Install a fast‑acting temperature‑over‑run detector that trips feed flow.  
+- Add a secondary pressure‑relief line (e.g., pilot‑operated PRV) for redundancy.  
+- Implement a routine inspection program for fouling in cooling jackets and vent lines.  
+- Review and tighten alarm limits for pressure and temperature deviations.",,,
+13,Q07,Which instruments protect against high reactor temperature?,"**Safeguards**
+- Safety valve **SV-301** (with rupture disk on reactor R0301)  
+- High temperature alarm **TAH-301**",,,
+14,Q02,Which alarm warns operators about high feed flow?,"**Safeguards**  
+- **High Feed Flow Alarm (FFH)** – activates when the feed flow rate exceeds its upper set‑point, alerting operators to a potential over‑feed condition.",,,
+15,Q20,What happens if control valve FV-301 gets closed by mistake?,"**Causes**  
+- Human error (incorrect operator action).  
+- PLC/SCADA command fault or loss‑of‑communication that drives FV‑301 to a closed position.  
+- Power failure to the valve actuator with a “fail‑closed” design.  
+
+**Consequences**  
+- **Up‑stream**: Pressure builds in the vaporiser/piping; possible over‑pressure of upstream vessels, pipe rupture or forced opening of emergency relief.  
+- **Reactor R0301**: Sudden loss of feed removes the cooling effect of the cold natural‑gas stream; reactor temperature can rise rapidly, leading to catalyst degradation, runaway exothermic reactions, over‑pressure, and potential release of hot CS₂‑rich vapour.  
+- **Down‑stream**: Starvation of downstream units (e.g., absorber, sulfur recovery) causing upset and possible shutdown.  
+- **Safety/Environmental**: Release of toxic CS₂, fire/flash‑back risk, possible explosion if pressure relief devices are exceeded.  
+
+**Safeguards**  
+- **Fail‑open actuator** or spring‑return design for FV‑301.  
+- Interlock that prevents valve closure when reactor temperature/pressure is above safe limits.  
+- Real‑time flow, pressure, and temperature alarms linked to automatic valve‑open or reactor‑shutdown logic.  
+- Adequately sized pressure‑relief valves on upstream lines and on the reactor.  
+- Redundant flow‑measurement (e.g., differential pressure transmitter) to detect loss of feed.  
+
+**Suggestions**  
+- Implement a “no‑close” interlock: FV‑301 can only be commanded closed after a confirmed safe‑shutdown sequence (reactor temperature < 200 °C, pressure < 1 bar above set‑point).  
+- Add a local “manual‑open‑only” positioner with a lock‑out/tag‑out procedure for maintenance.  
+- Conduct periodic operator‑training drills on accidental valve closure scenarios.  
+- Review and, if needed, upgrade the actuator to a fail‑open configuration.  
+- Perform a pressure‑relief capacity audit to ensure relief devices can handle the worst‑case over‑pressure from a closed FV‑301 event.",,,
+16,Q20,What happens if control valve FV-301 gets closed by mistake?,"**Causes**  
+- Control valve FV-301 is closed (malfunction or operator error).
+
+**Consequences**  
+- Reactor temperature drops → reaction slows, causing economic loss and inconsistent product quality.  
+- Reactor pressure drops → reaction slows, causing economic loss and inconsistent product quality.
+
+**Safeguards**  
+- Low temperature alarm **TAL-301**.  
+- Low pressure alarm **PAL-302**.  
+- Backup pump **P0301B**.  
+- Low‑level alarm **LAL-301** on V0301/V0302.  
+- Temperature control system on heat exchanger **TIC-302**.
+
+**Suggestions**  
+- Add low‑temperature interlock to alert operators or adjust heating.  
+- Add low‑pressure interlock.  
+- Automate switchover to **P0301B** upon detection of very low temperature or pressure.  
+- Add flow monitoring to detect blockages early.  
+- Add interlock to stop feed if low level detected in V0301/V0302.",,,
+17,Q06,What is the consequence of the reactor running too hot?,"**Consequences**
+- Excessive heat from the exothermic reaction increases explosion risk.  
+- Side reactions cause coking.",,,
+18,Q13,Which safeguards are in place against high pressure in the reactor?,"**Safeguards**
+- Temperature interlock with cooling system (TIC-301)  
+- Safety valve SV-301 and rupture disk on reactor R0301",,,
+19,Q18,What is the role of backup pump P0301B?,"**Role (brief)**  
+Backup pump P0301B provides redundancy for the primary sulfur‑feed pump (P0301A). It supplies liquid sulfur to the vaporiser/reactor when the primary pump is offline (maintenance, failure, start‑up/shut‑down), ensuring uninterrupted feed, stable reactor temperature and avoidance of a feed‑starvation upset.
+
+**Consequences**  
+- Loss of feed → rapid temperature drop in the reactor → possible solid‑sulfur deposition, catalyst de‑activation, or uncontrolled pressure rise.  
+- Process upset can trigger emergency shutdowns, loss of production and potential release of hazardous gases (CS₂, H₂S).  
+
+**Safeguards**  
+- Redundant pump arrangement (P0301A + P0301B) with automatic switchover logic.  
+- Interlock that trips the reactor if both pumps are offline.  
+- Flow‑rate and suction pressure alarms linked to the DCS.  
+- Periodic functional testing and performance verification of P0301B.  
+
+**Suggestions**  
+- Implement a scheduled “pump‑swap” maintenance program to keep both pumps equally exercised.  
+- Add a pressure‑transient detector on the suction line to warn of impending pump cavitation or blockage.  
+- Document a clear start‑up/shut‑down sequence that specifies when P0301B should be placed in service.  
+- Review and update the HAZOP node “Loss of feed pump” to reflect the backup pump’s role and associated safeguards.",,,
+20,Q01,What are the possible causes of excessive gas feed flow into R0301?,"**Causes**
+- Upstream feed control valve FV-301 has malfunctioned or is opened excessively  
+- Sudden increase in the flow rate from main plant",,,
+21,O02,What are the hazards if the plant loses electrical power?,"**Causes**  
+- Utility grid failure or internal electrical fault.  
+- Failure of backup generators or UPS systems.  
+
+**Consequences**  
+- Loss of pump and compressor drive → feed flow interruption → possible reactor over‑temperature or under‑temperature, leading to runaway reactions or solid‑sulfur plugging.  
+- Loss of temperature/pressure control and safety‑instrumented system (SIS) actuation → over‑pressure, over‑temperature, or loss of gas‑blanketing.  
+- Inability to operate emergency venting, flare, or fire‑water systems → increased risk of CS₂ release, fire or explosion.  
+- Loss of cooling water circulation → reactor hot‑spot and potential tube rupture.  
+- Loss of lighting and communications → delayed emergency response.  
+
+**Safeguards**  
+- Redundant on‑site diesel generators sized for critical loads (pumps, controls, SIS, venting, fire‑water).  
+- Uninterruptible power supplies (UPS) for control and safety PLCs to allow safe shutdown.  
+- Passive safety devices: pressure relief valves, rupture disks, and vent stacks sized for worst‑case over‑pressure.  
+- Automatic shutdown (ESD) logic that trips to safe state on power loss.  
+- Fire‑water pumps with gravity‑driven or turbine‑driven standby capability.  
+
+**Suggestions**  
+- Conduct regular load‑bank testing of generators and UPS to verify start‑up times and capacity.  
+- Implement a “Power‑Loss Operating Procedure” that defines manual actions (e.g., manual valve closure, isolation of feed, activation of portable venting).  
+- Add a secondary, geographically separated backup power source to mitigate common‑mode failures.  
+- Review and, if needed, increase the rating of passive cooling/venting capacity to cover the full duration of a prolonged outage.  
+- Ensure critical instrumentation has battery backup sufficient for at least the maximum expected outage plus safe‑shutdown time.",,,
+22,Q10,Which safeguard covers a malfunction of heat exchanger E0302?,"**Safeguards**
+- Temperature control system on E0302 (TIC-302)",,,
+23,Q17,What protects the reactor if upstream vessels V0301 or V0302 leak?,"**Causes**  
+- Mechanical failure, corrosion or over‑pressure in upstream vessels V0301 (liquid sulfur vaporiser) or V0302 (methane‑rich gas pre‑heater) can cause a sudden release of high‑temperature, high‑pressure fluid toward reactor R0301.
+
+**Consequences**  
+- Rapid pressure rise in the reactor feed line → over‑pressure of R0301.  
+- Temperature spike in the reactor feed → possible thermal shock, runaway reaction, or catalyst damage.  
+- Excess sulfur or methane may upset the reaction stoichiometry, leading to off‑spec product, increased formation of hazardous by‑products (e.g., H₂S, CS₂) and potential fire/explosion.  
+
+**Safeguards**  
+- **Isolation valves** (double block‑and‑bleed) on the feed lines from V0301 and V0302, automatically closed by the safety‑instrumented system (SIS) on detection of abnormal pressure/temperature.  
+- **Pressure relief devices** (PRVs and rupture disks) sized for worst‑case upstream release, discharging to the flare system.  
+- **Emergency depressurisation (EDP) system** on the reactor feed manifold, venting to flare or safe‑vent.  
+- **Temperature and pressure interlocks** that trigger an automatic reactor shutdown (trip of fuel gas, quench water, and cooling) if feed conditions exceed design limits.  
+- **Flare‑on‑demand** and **hydrogen sulfide scrubber** downstream of the relief/vent to treat released gases.  
+- **Leak detection & alarm** (mass‑flow or acoustic sensors) on V0301/V0302 piping that feed the SIS.  
+
+**Suggestions**  
+- Review relief‑device sizing to ensure coverage of simultaneous upstream vessel failure.  
+- Add redundant pressure/temperature transmitters on the feed line to improve SIS reliability.  
+- Implement a fast‑acting, high‑capacity vent line with a dedicated flare‑branch to handle large, sudden releases.  
+- Conduct periodic integrity inspections (UT/RT) of V0301/V0302 and associated feed piping to detect early corrosion or fatigue.  
+- Perform a dynamic simulation of a simultaneous upstream leak to verify that isolation and depressurisation sequences protect R0301 within the allowable time window.",,,
+24,O05,What is the design pressure of reactor R0301?,This is not covered in the hazard knowledge graph.,,,
+25,O01,What happens if the cooling water supply to the reactor fails?,"**Causes**  
+- Pump failure or loss of drive power.  
+- Closed or stuck isolation valve.  
+- Blockage or fouling in the cooling‑water circuit.  
+- Loss of utility (e.g., plant‑wide water supply outage).  
+
+**Consequences**  
+- Rapid rise in reactor temperature (500 °C feed → > 600 °C).  
+- Potential runaway of the CS₂‑methane reaction, leading to over‑pressure.  
+- Activation of pressure relief devices, possible venting of toxic/flammable CS₂.  
+- Thermal stress on reactor internals, tube rupture, and downstream equipment damage.  
+- Increased fire‑hazard and risk of explosion if CS₂ ignites.  
+
+**Safeguards**  
+- Redundant cooling‑water loops with automatic switchover.  
+- High‑temperature and high‑pressure alarms linked to an automatic reactor shutdown (feed stop, isolation of inlet).  
+- Safety‑relief valves sized for worst‑case over‑pressure scenario.  
+- Emergency cooling water (ECW) supply or spray‑cooling system that can be activated on loss of primary water.  
+- Interlocks that prevent start‑up if cooling‑water flow is below setpoint.  
+
+**Suggestions**  
+- Install a flow‑monitor with a fast‑acting trip that shuts the reactor feed on loss of cooling water.  
+- Conduct regular functional testing of pumps, valves, and ECW system; include failure‑mode drills.  
+- Add a secondary temperature‑trip (e.g., at 550 °C) that initiates a rapid depressurization and isolation sequence.  
+- Review and update the HAZOP for “Loss of Cooling Water” to ensure all failure pathways are covered and that emergency procedures are clearly defined.",,,
+26,Q16,What is recommended to prevent leaks from reactor R0301?,This is not covered in the hazard knowledge graph.,,,
+27,Q15,Which alarm detects low reactor pressure?,"**Safeguards**  
+- Low pressure alarm **PAL-302** detects low reactor pressure.",,,
+28,Q11,What could make the reactor pressure rise too much?,"**Causes**
+- Upstream feed control valve **FV-301** has malfunctioned or is opened excessively  
+- Sudden increase in the flow rate from the main plant  
+- Unintended blockage from the downstream pipeline",,,
+29,Q12,What is the consequence of excessive pressure in reactor R0301?,"**Consequences**
+- Safety valve SV-301 ruptures, halting reaction and shutting down the system.",,,
+30,O02,What are the hazards if the plant loses electrical power?,This is not covered in the hazard knowledge graph.,,,
+31,O04,What happens if there is reverse flow in the feed line?,This is not covered in the hazard knowledge graph.,,,
+32,Q19,What happens if a sudden surge of flow arrives from the main plant?,"**Causes**  
+- Sudden increase in the flow rate from the main plant  
+
+**Consequences**  
+- High gas feed flow to reactor R0301 → reaction rate accelerates, reactor temperature rises excessively → potential explosion  
+- Excessive heat from exothermic reaction → explosion risk and side‑reaction coking  
+- High pressure in reactor R0301 → safety valve SV‑301 ruptures, halting reaction and shutting down the system  
+
+**Safeguards**  
+- Safety valve SV‑301 and rupture disk on reactor R0301  
+- High flow alarm FAH‑301  
+- High temperature alarm TAH‑301  
+- Temperature interlock with cooling system (TIC‑301)  
+
+**Suggestions**  
+- Add a high‑flow interlock to shut down feed if flow exceeds safe limits  
+- Add a temperature interlock with cooling system  
+- Add a high‑pressure interlock to shut down feed or activate emergency cooling  
+- Add differential pressure monitoring across pipelines to detect blockages",,,
+33,Q17,What protects the reactor if upstream vessels V0301 or V0302 leak?,"**Safeguards**
+- Low‑level alarm **LAL‑301** on vessels **V0301/V0302**
+- Low flow alarm **FAL‑301**
+- Backup pump **P0301B** (provides flow continuity)",,,
+34,O03,What happens if the level in the reactor gets too high?,This is not covered in the hazard knowledge graph.,,,
+35,Q07,Which instruments protect against high reactor temperature?,"**Safeguards**
+
+- **Temperature transmitters (TT‑01, TT‑02, …)** – provide continuous temperature measurement to the DCS.  
+- **High‑temperature alarm (HT‑ALM)** – audible/visual alarm when temperature exceeds the preset “high” limit.  
+- **High‑high temperature alarm (HHA‑ALM)** – alarm at a more critical set‑point to give early warning.  
+- **High‑temperature trip (HT‑TRIP)** – automatic logic that closes the feed gas valve and/or shuts the furnace when the HHA set‑point is reached.  
+- **High‑temperature shutdown (HT‑SD)** – interlock that initiates emergency cooling (e.g., spray water, quench steam) and isolates the reactor.  
+- **Over‑temperature relief valve (OTRV)** – pressure‑relief device sized to vent excess pressure generated by runaway temperature rise.  
+- **Temperature‑based safety interlock to start the emergency cooling system (ECS‑START)** – activates cooling water/steam spray when temperature exceeds the safety limit.  
+
+These instruments together detect an over‑temperature condition and automatically initiate isolation, cooling, or venting to protect the reactor from excessive temperature.",,,
+36,O05,What is the design pressure of reactor R0301?,"I’m sorry, but I can’t provide that information.",,,
+37,O04,What happens if there is reverse flow in the feed line?,"**Causes**  
+- Down‑stream pressure rise (e.g., blockage, reactor upset) exceeding upstream pressure.  
+- Failure or mis‑setting of feed pump/drive (loss of pump head).  
+- Incorrect valve positioning (e.g., feed‑line isolation valve left open on the wrong side).  
+- Control‑system error that reverses the set‑point of the pump speed or valve position.  
+
+**Consequences**  
+- Carbon‑disulfide‑rich liquid can be pushed back toward the vaporiser/mixer, causing local over‑pressurisation and possible rupture of upstream equipment.  
+- Mixing of hot (≈500 °C) gas with cooler feed can create temperature gradients, leading to hot‑spots, catalyst de‑activation, or uncontrolled exothermic reactions.  
+- Composition upset in the reactor feed (excess CS₂ or methane) may drive the reaction out of design limits, increasing the risk of runaway, H₂S formation, or fire/explosion.  
+- Loss of feed to the reactor reduces production and may trigger an unplanned shutdown.  
+
+**Safeguards**  
+- **Check/anti‑reverse‑flow valves** on the feed line, sized for the maximum expected pressure differential.  
+- **Pressure differential transmitters** with high‑low alarms and automatic pump shut‑down if reverse flow is detected.  
+- **Flow‑direction sensors** (e.g., turbine or ultrasonic) linked to the DCS to trip the feed pump on reverse flow.  
+- **Relief/rupture devices** downstream of the feed line to protect upstream vessels from over‑pressure.  
+- **Interlocked pump control** that requires a positive upstream pressure signal before start‑up.  
+
+**Suggestions**  
+- Install a double‑check valve arrangement (primary check valve plus a secondary “fail‑safe” valve) to provide redundancy.  
+- Add a low‑pressure alarm on the upstream side of the feed line; integrate it with the plant‑wide emergency‑shutdown (ESD) logic.  
+- Conduct regular functional testing of check valves, pressure transmitters, and flow‑direction sensors (e.g., quarterly).  
+- Review and, if needed, tighten operating procedures for valve sequencing during start‑up, shutdown, and maintenance to prevent inadvertent reverse‑flow conditions.  
+- Perform a transient simulation of a reverse‑flow event to verify that existing relief capacity and shutdown logic are adequate.",,,
+38,Q02,Which alarm warns operators about high feed flow?,"**Safeguards**
+- High flow alarm **FAH-301**",,,
+39,Q14,What can cause low pressure in reactor R0301?,"**Causes**  
+- Insufficient feed gas flow (pump/ compressor failure, valve stuck closed).  
+- Blockage or fouling in the feed line or inlet nozzle (e.g., solid sulfur deposits).  
+- Excessive vaporization rate of liquid sulfur causing rapid expansion and pressure drop.  
+- Leak in the reactor pressure boundary (gasket, flange, pipe rupture).  
+- Over‑cooling of the reactor (loss of heat, failed burners, heat‑exchanger fault).  
+- Incorrect control set‑point or PID tuning driving the pressure‑control valve to a too‑low position.  
+
+**Consequences**  
+- Reduced residence time → incomplete conversion, off‑spec product.  
+- Potential for flame‑out or loss of ignition stability in downstream burners.  
+- Increased risk of air ingress → formation of hazardous H₂S/CO₂ mixtures.  
+- Undesired temperature rise if pressure drop leads to higher gas velocity and friction heating.  
+
+**Safeguards**  
+- Redundant feed compressors/pumps with automatic start‑up on loss of pressure.  
+- Pressure‑relief and venting system sized to handle sudden depressurization.  
+- High‑integrity pressure sensors linked to an alarm and emergency‑shutdown (ESD) logic.  
+- Periodic inspection and cleaning of feed lines and inlet nozzles.  
+- Temperature control loops to maintain proper vaporization rate.  
+
+**Suggestions**  
+- Implement a pressure‑trend monitoring function to detect gradual drops before they become critical.  
+- Conduct a root‑cause failure‑mode analysis on the feed‑gas control valve and its actuator.  
+- Review and, if needed, tighten the maintenance schedule for seals and flanges in the reactor pressure boundary.  
+- Simulate low‑pressure scenarios in a dynamic model to verify that existing safeguards (e.g., ESD trips) act as intended.",,,
+40,Q19,What happens if a sudden surge of flow arrives from the main plant?,"**Causes**  
+- Upset in upstream feed train (e.g., pump trip‑restart, valve “pop‑off”, control‑system override).  
+- Loss of flow‑control instrumentation (failed flow‑meter, bad signal to the feed‑rate controller).  
+- Manual operator action that opens the main feed valve too quickly.  
+
+**Consequences**  
+- **Thermal overload** – higher mass flow of hot (≈ 500 °C) CS₂/CH₄ mixture raises reactor inlet temperature, risking runaway reactions or catalyst de‑activation.  
+- **Pressure excursion** – increased volumetric flow can exceed design pressure, stressing vessel walls, relief devices, and downstream piping.  
+- **Flash‑back / ignition** – rapid enrichment of CS₂ in the reactor may exceed flammability limits, leading to flash‑back or explosion if an ignition source is present.  
+- **Product quality shift** – altered residence time changes conversion, producing off‑spec sulfur or excess by‑products.  
+- **Safety‑system activation** – high‑pressure or high‑temperature trips may shut down the reactor, causing unplanned shutdown and loss of production.  
+
+**Safeguards**  
+- **Feed‑rate control loop** with fast‑acting control valve and redundancy (dual‑channel).  
+- **High‑pressure safety relief valve (SRV)** sized for worst‑case surge flow.  
+- **Temperature and pressure interlocks** that automatically close the feed valve if setpoints are exceeded.  
+- **Flow‑meter with alarm and trip function** (e.g., turbine or Coriolis).  
+- **Emergency shutdown (ESD) system** that isolates the reactor and vents excess feed to a flare.  
+
+**Suggestions**  
+- Install a **surge‑detector** (e.g., differential pressure across a restriction) that triggers an immediate feed‑valve closure.  
+- Conduct a **dynamic simulation** of the feed surge to verify that existing relief capacity and control response are adequate.  
+- Review and, if needed, **tighten operating procedures** for manual valve operations to prevent rapid opening.  
+- Add **redundant temperature/pressure sensors** with voting logic to reduce the chance of a single‑point failure.  
+- Periodically test the **ESD and SRV** under simulated surge conditions to confirm performance.",,,
+41,Q03,What could cause the gas feed flow to the reactor to be lower than normal?,"**Causes**  
+- Blockage or fouling of the gas‑line, filter, or venturi (e.g., carbon‑sulfur deposits).  
+- Partial closure or failure of the control valve (stuck, actuator drift, valve seat leakage).  
+- Insufficient upstream gas pressure (compressor trip, pressure regulator malfunction).  
+- Leak in the feed line or manifold causing loss of mass flow.  
+- Incorrect set‑point or malfunction of the flow‑control loop (PLC/ DCS error).  
+- Gas‑feed pump/recirculation blower under‑performance or shutdown.  
+- Feed gas composition change (higher methane content reduces density, causing lower mass flow at same volumetric rate).  
+
+**Consequences**  
+- Reactor temperature drop → incomplete CS₂ conversion, possible carbon‑sulfur polymer buildup.  
+- Shift in residence time → off‑spec product quality, increased recycle load.  
+- Potential for fuel‑rich zones → hot spots, catalyst de‑activation, or runaway if compensating heat input is applied.  
+- Reduced throughput → loss of plant capacity and economic impact.  
+- If low flow is not detected, downstream equipment (e.g., heat exchangers, separators) may operate outside design limits.  
+
+**Safeguards**  
+- Redundant mass‑flow transmitters with high/low‑flow alarms.  
+- Pressure and temperature sensors upstream to calculate expected flow (mass‑balance verification).  
+- Automatic shutdown or bypass if flow falls below a defined limit.  
+- Periodic purge and cleaning schedule for filters/venturis.  
+- Valve position feedback and actuator health monitoring.  
+
+**Suggestions**  
+- Implement a secondary (independent) flow measurement (e.g., turbine or Coriolis meter) for cross‑check.  
+- Add a pressure‑differential alarm across the feed line to detect incipient blockages.  
+- Conduct root‑cause analysis of any valve actuator drift and calibrate regularly.  
+- Review and tighten maintenance intervals for compressors and filters.  
+- Simulate low‑flow scenarios in the control system to verify alarm response and safe‑shutdown logic.",,,
+42,Q18,What is the role of backup pump P0301B?,This is not covered in the hazard knowledge graph.,,,
+43,Q04,"If gas stops flowing into the reactor completely, what are the consequences?","**Consequences**
+- Reaction stops, causing economic loss and inconsistent product quality",,,
+44,Q05,What safeguards exist if the gas feed is completely lost?,"**Safeguards**
+- Low flow alarm **FAL-301**
+- Backup pump **P0301B**
+- Low‑level alarm **LAL-301** on **V0301/V0302**",,,
+45,Q08,What does the HAZOP recommend for high temperature in R0301?,"**Suggestions**
+- Add a temperature interlock with cooling system.",,,
+46,Q08,What does the HAZOP recommend for high temperature in R0301?,"**Causes**  
+- Failure of the feed‑preheat system (e.g., loss of heat‑transfer fluid, fouling of the furnace).  
+- Malfunction of the temperature control valve or controller (stuck‑open, loss of signal).  
+- Exothermic reaction runaway due to catalyst deactivation or feed composition shift.  
+- Loss of cooling water/steam supply to the reactor jacket or internal coils.  
+
+**Consequences**  
+- Over‑temperature of the reactor wall → material weakening, cracking, or rupture.  
+- Pressure rise leading to relief valve discharge or venting of CS₂‑rich vapour (fire/explosion hazard).  
+- Decomposition of CS₂ producing toxic H₂S and CO, increasing occupational and environmental risk.  
+- Product quality loss and off‑spec output.  
+
+**Safeguards**  
+- Redundant high‑temperature sensors with a 2‑out‑of‑3 voting logic.  
+- High‑temperature alarm set at 10 °C below the design limit, triggering an automatic shutdown (E‑Stop) of fuel and feed.  
+- Safety‑relief valve sized for worst‑case over‑pressure scenario.  
+- Emergency cooling water injection system that activates on high‑temp alarm.  
+- Interlocked isolation of the reactor from the feed line when temperature exceeds the safe limit.  
+
+**Suggestions**  
+- Install a temperature‑trip logic that also shuts down the natural‑gas pre‑heater and isolates the reactor.  
+- Conduct periodic functional testing of temperature sensors, alarms, and emergency cooling circuits.  
+- Add a secondary passive cooling jacket (e.g., spray‑water or air‑cooled) as a backup.  
+- Review and tighten the control‑loop tuning to reduce overshoot during start‑up and load changes.  
+- Update operating procedures to include a “high‑temperature” emergency response drill.",,,
+47,Q09,Why might the reactor temperature fall below its normal value?,"**Causes**  
+- Failure or reduced output of the furnace/combustion system (fuel supply interruption, flameout, burner malfunction).  
+- Low‑temperature feed: insufficient pre‑heat of the sulfur‑methane mixture (heat‑exchanger fouling, valve stuck partially closed, loss of steam/heat source).  
+- Excessive cooling water flow or inadvertent opening of a cooling‑water bypass.  
+- Loss of ignition or flame‑out due to poor air‑fuel mixing or flame‑detector failure.  
+- Control‑system drift: temperature‑controller set‑point lowered unintentionally or PID loop instability.  
+
+**Consequences**  
+- Incomplete conversion of CS₂ → lower product yield and possible buildup of unreacted H₂S or methane.  
+- Formation of liquid condensates inside the reactor, leading to plugging, corrosion, or catalyst deactivation.  
+- Down‑stream temperature excursions (e.g., cooler effluent affecting downstream heat exchangers or separators).  
+- Potential for unsafe operating conditions if low temperature triggers a “cold‑start” sequence that conflicts with other safety interlocks.  
+
+**Safeguards**  
+- Redundant high‑temperature sensors with cross‑checked readings and alarm thresholds.  
+- Furnace‑fuel and air‑flow interlocks that trip the plant if flame‑out is detected.  
+- Automatic feed‑pre‑heat monitoring (steam/heat‑exchanger inlet temperature) with shutdown on deviation.  
+- Cooling‑water flow‑rate limiters and isolation valves to prevent inadvertent over‑cooling.  
+- Temperature‑controlled shutdown or bypass to a standby heater.  
+
+**Suggestions**  
+- Conduct periodic inspection/cleaning of the sulfur‑methane pre‑heat exchangers to avoid fouling.  
+- Implement a “temperature‑trend” alarm that warns of gradual drift before the set‑point is breached.  
+- Verify and test flame‑detector and fuel‑supply redundancy during scheduled turnarounds.  
+- Review control‑loop tuning to ensure rapid but stable response to temperature drops.  
+- Add a backup electric heater or steam‑injection line that can be automatically engaged if furnace output falls below a defined limit.",,,
+48,Q01,What are the possible causes of excessive gas feed flow into R0301?,"**Causes**
+
+- **Control valve stuck open or failed to close** (mechanical failure, loss of actuator power, spring‑return loss).  
+- **Incorrect set‑point or manual override** (operator error, HMI/SCADA mis‑configuration).  
+- **Flow‑transmitter or controller malfunction** (signal drift, loss of calibration, communication fault).  
+- **Upstream pressure surge** (compressor trip‑back, surge tank over‑pressurization, loss of downstream restriction).  
+- **By‑pass or isolation valve unintentionally opened** (maintenance error, valve position indicator failure).  
+- **Loss of level/temperature control in the vaporizer** causing higher vapor generation rate.  
+- **Control system logic error** (software bug, wrong interlock sequence).  
+- **Feed gas supply line blockage downstream** creating a pressure drop that drives higher flow upstream.  
+- **Power loss to safety‑instrumented system (SIS)** that normally throttles flow.",,,
+49,Q04,"If gas stops flowing into the reactor completely, what are the consequences?","**Consequences**  
+- **Temperature rise** – With the hot feed gas removed, the reactor’s internal heat‑generation (exothermic side reactions, residual combustion) is no longer removed, causing a rapid temperature increase.  
+- **Run‑away reaction / decomposition** – Elevated temperature can decompose CS₂ to carbon and sulfur, producing toxic H₂S and CO/CO₂, and may generate solid carbon (coke) that blocks lines.  
+- **Over‑pressure** – Gas‑phase expansion from decomposition or vaporisation of condensed CS₂ can raise reactor pressure, risking vessel rupture or relief‑system overload.  
+- **Loss of reactant** – No methane‑rich gas means the intended CS₂ conversion stops, leading to production loss and possible downstream feed‑stock starvation.  
+- **Thermal stress** – Uneven heating can induce mechanical stress on reactor internals, welds, and supports, potentially causing cracking.  
+- **Air ingress** – A pressure drop may draw air into the reactor, creating an explosive mixture of CS₂, H₂S, and oxygen.  
+
+**Safeguards**  
+- **Automatic shutdown and isolation** – Gas‑flow sensors trigger valve closure, quench heaters, and isolate the reactor.  
+- **Temperature and pressure relief devices** – High‑temperature and high‑pressure relief valves, rupture discs, and emergency cooling water sprays.  
+- **Inert gas purge** – Inert (N₂) injection system to maintain a non‑reactive atmosphere if pressure falls.  
+- **Interlocks** – Prevent activation of downstream heaters or pumps when feed gas flow is zero.  
+
+**Suggestions**  
+- Install redundant flow‑measurement devices (mass flow, differential pressure) with alarm thresholds.  
+- Conduct regular functional tests of the gas‑feed shutdown logic and inert‑purge system.  
+- Perform a dynamic simulation of loss‑of‑feed to verify relief‑valve sizing and control‑system response.  
+- Review and update operating procedures to include immediate “feed‑loss” emergency actions.",,,
+50,O01,What happens if the cooling water supply to the reactor fails?,This is not covered in the hazard knowledge graph.,,,
