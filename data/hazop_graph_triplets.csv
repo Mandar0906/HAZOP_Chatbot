@@ -1,0 +1,115 @@
+head,relation,tail,head_label,tail_label,rows
+CAU:control_valve_fv_301_has_malfunctioned_or_is_closed,related_to,INST:fv_301,Control valve FV-301 has malfunctioned or is closed,FV-301,"R13,R21"
+CAU:feed_pump_p0301_has_malfunctioned,related_to,EQ:p0301,Feed pump P0301 has malfunctioned,P0301,"R04,R08,R14,R22"
+CAU:heat_exchanger_e0302_has_malfunctioned,related_to,EQ:e0302,Heat exchanger E0302 has malfunctioned,E0302,R17
+CAU:leakage_from_the_reactor_r0301,related_to,EQ:reactor_r0301,Leakage from the reactor R0301,Reactor R0301,R25
+CAU:leakage_from_the_upstream_equipment_v0301_v0302,related_to,EQ:v0301,Leakage from the upstream equipment V0301/V0302,V0301,"R06,R10,R16,R24"
+CAU:leakage_from_the_upstream_equipment_v0301_v0302,related_to,EQ:v0302,Leakage from the upstream equipment V0301/V0302,V0302,"R06,R10,R16,R24"
+CAU:unintended_closure_of_the_control_valve_fv_301,related_to,INST:fv_301,Unintended closure of the control valve FV-301,FV-301,R07
+CAU:unintended_malfunction_of_the_control_valve_fv_301,related_to,INST:fv_301,Unintended malfunction of the control valve FV-301,FV-301,R03
+CAU:upstream_feed_control_valve_fv_301_has_malfunctioned_or_is_opened_excessively,related_to,INST:fv_301,Upstream feed control valve FV-301 has malfunctioned or is opened excessively,FV-301,"R01,R11,R18"
+DEV:reactor_r0301|gas_feed_flow|less,caused_by,CAU:feed_pump_p0301_has_malfunctioned,Low gas feed flow to reactor R0301,Feed pump P0301 has malfunctioned,R04
+DEV:reactor_r0301|gas_feed_flow|less,caused_by,CAU:leakage_from_the_upstream_equipment_v0301_v0302,Low gas feed flow to reactor R0301,Leakage from the upstream equipment V0301/V0302,R06
+DEV:reactor_r0301|gas_feed_flow|less,caused_by,CAU:unintended_closure_of_the_upstream_pipeline,Low gas feed flow to reactor R0301,Unintended closure of the upstream pipeline,R05
+DEV:reactor_r0301|gas_feed_flow|less,caused_by,CAU:unintended_malfunction_of_the_control_valve_fv_301,Low gas feed flow to reactor R0301,Unintended malfunction of the control valve FV-301,R03
+DEV:reactor_r0301|gas_feed_flow|less,results_in,CON:reaction_slows_causing_economic_loss_and_inconsistent_product_quality,Low gas feed flow to reactor R0301,"Reaction slows, causing economic loss and inconsistent product quality","R03,R04,R05,R06"
+DEV:reactor_r0301|gas_feed_flow|less,has_guideword,GW:less,Low gas feed flow to reactor R0301,Less,"R03,R04,R05,R06"
+DEV:reactor_r0301|gas_feed_flow|less,prevented_by,SAF:backup_pump_p0301b,Low gas feed flow to reactor R0301,Backup pump P0301B,R04
+DEV:reactor_r0301|gas_feed_flow|less,prevented_by,SAF:low_flow_alarm_fal_301,Low gas feed flow to reactor R0301,Low flow alarm FAL-301,"R03,R04,R05,R06"
+DEV:reactor_r0301|gas_feed_flow|less,prevented_by,SAF:low_level_alarm_lal_301_on_v0301_v0302,Low gas feed flow to reactor R0301,Low-level alarm LAL-301 on V0301/V0302,R06
+DEV:reactor_r0301|gas_feed_flow|less,recommends,SUG:add_a_differential_pressure_sensor_across_pipelines_to_detect_blockages,Low gas feed flow to reactor R0301,Add a differential pressure sensor across pipelines to detect blockages,R05
+DEV:reactor_r0301|gas_feed_flow|less,recommends,SUG:add_a_low_flow_interlock_to_alert_operators,Low gas feed flow to reactor R0301,Add a low flow interlock to alert operators,R03
+DEV:reactor_r0301|gas_feed_flow|less,recommends,SUG:add_an_interlock_to_stop_feed_if_low_level_detected_in_v0301_v0302,Low gas feed flow to reactor R0301,Add an interlock to stop feed if low level detected in V0301/V0302,R06
+DEV:reactor_r0301|gas_feed_flow|less,recommends,SUG:automate_switchover_to_backup_pump_p0301b_upon_detection_of_very_low_flow,Low gas feed flow to reactor R0301,Automate switchover to backup pump P0301B upon detection of very low flow,R04
+DEV:reactor_r0301|gas_feed_flow|more,caused_by,CAU:sudden_increase_in_the_flow_rate_from_main_plant,High gas feed flow to reactor R0301,Sudden increase in the flow rate from main plant,R02
+DEV:reactor_r0301|gas_feed_flow|more,caused_by,CAU:upstream_feed_control_valve_fv_301_has_malfunctioned_or_is_opened_excessively,High gas feed flow to reactor R0301,Upstream feed control valve FV-301 has malfunctioned or is opened excessively,R01
+DEV:reactor_r0301|gas_feed_flow|more,results_in,CON:reaction_rate_accelerates_reactor_temperature_rises_excessively_leading_to_potential_explosion,High gas feed flow to reactor R0301,"Reaction rate accelerates, reactor temperature rises excessively, leading to potential explosion","R01,R02"
+DEV:reactor_r0301|gas_feed_flow|more,has_guideword,GW:more,High gas feed flow to reactor R0301,More,"R01,R02"
+DEV:reactor_r0301|gas_feed_flow|more,prevented_by,SAF:high_flow_alarm_fah_301,High gas feed flow to reactor R0301,High flow alarm FAH-301,"R01,R02"
+DEV:reactor_r0301|gas_feed_flow|more,prevented_by,SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301,High gas feed flow to reactor R0301,Safety valve SV-301 and rupture disk on reactor R0301,"R01,R02"
+DEV:reactor_r0301|gas_feed_flow|more,recommends,SUG:add_a_high_flow_interlock_to_shut_down_feed_if_flow_exceeds_safe_limits,High gas feed flow to reactor R0301,Add a high flow interlock to shut down feed if flow exceeds safe limits,"R01,R02"
+DEV:reactor_r0301|gas_feed_flow|none,caused_by,CAU:feed_pump_p0301_has_malfunctioned,No gas feed flow to reactor R0301,Feed pump P0301 has malfunctioned,R08
+DEV:reactor_r0301|gas_feed_flow|none,caused_by,CAU:leakage_from_the_upstream_equipment_v0301_v0302,No gas feed flow to reactor R0301,Leakage from the upstream equipment V0301/V0302,R10
+DEV:reactor_r0301|gas_feed_flow|none,caused_by,CAU:unintended_blockage_of_the_upstream_pipeline,No gas feed flow to reactor R0301,Unintended blockage of the upstream pipeline,R09
+DEV:reactor_r0301|gas_feed_flow|none,caused_by,CAU:unintended_closure_of_the_control_valve_fv_301,No gas feed flow to reactor R0301,Unintended closure of the control valve FV-301,R07
+DEV:reactor_r0301|gas_feed_flow|none,results_in,CON:reaction_stops_causing_economic_loss_and_inconsistent_product_quality,No gas feed flow to reactor R0301,"Reaction stops, causing economic loss and inconsistent product quality","R07,R08,R09,R10"
+DEV:reactor_r0301|gas_feed_flow|none,has_guideword,GW:none,No gas feed flow to reactor R0301,None,"R07,R08,R09,R10"
+DEV:reactor_r0301|gas_feed_flow|none,prevented_by,SAF:backup_pump_p0301b,No gas feed flow to reactor R0301,Backup pump P0301B,R08
+DEV:reactor_r0301|gas_feed_flow|none,prevented_by,SAF:low_flow_alarm_fal_301,No gas feed flow to reactor R0301,Low flow alarm FAL-301,"R07,R08,R09,R10"
+DEV:reactor_r0301|gas_feed_flow|none,prevented_by,SAF:low_level_alarm_lal_301_on_v0301_v0302,No gas feed flow to reactor R0301,Low-level alarm LAL-301 on V0301/V0302,R10
+DEV:reactor_r0301|gas_feed_flow|none,recommends,SUG:add_a_differential_pressure_sensor_across_pipelines_to_detect_blockages,No gas feed flow to reactor R0301,Add a differential pressure sensor across pipelines to detect blockages,R09
+DEV:reactor_r0301|gas_feed_flow|none,recommends,SUG:add_a_low_flow_interlock_to_alert_operators,No gas feed flow to reactor R0301,Add a low flow interlock to alert operators,R07
+DEV:reactor_r0301|gas_feed_flow|none,recommends,SUG:add_an_interlock_to_stop_feed_if_low_level_detected_in_v0301_v0302,No gas feed flow to reactor R0301,Add an interlock to stop feed if low level detected in V0301/V0302,R10
+DEV:reactor_r0301|gas_feed_flow|none,recommends,SUG:automate_switchover_to_backup_pump_p0301b_upon_detection_of_zero_flow,No gas feed flow to reactor R0301,Automate switchover to backup pump P0301B upon detection of zero flow,R08
+DEV:reactor_r0301|pressure|less,caused_by,CAU:blockage_or_leakage_of_the_upstream_pipeline,Low pressure in reactor R0301,Blockage or leakage of the upstream pipeline,R23
+DEV:reactor_r0301|pressure|less,caused_by,CAU:control_valve_fv_301_has_malfunctioned_or_is_closed,Low pressure in reactor R0301,Control valve FV-301 has malfunctioned or is closed,R21
+DEV:reactor_r0301|pressure|less,caused_by,CAU:feed_pump_p0301_has_malfunctioned,Low pressure in reactor R0301,Feed pump P0301 has malfunctioned,R22
+DEV:reactor_r0301|pressure|less,caused_by,CAU:leakage_from_the_reactor_r0301,Low pressure in reactor R0301,Leakage from the reactor R0301,R25
+DEV:reactor_r0301|pressure|less,caused_by,CAU:leakage_from_the_upstream_equipment_v0301_v0302,Low pressure in reactor R0301,Leakage from the upstream equipment V0301/V0302,R24
+DEV:reactor_r0301|pressure|less,results_in,CON:reaction_slows_causing_economic_loss_and_inconsistent_product_quality,Low pressure in reactor R0301,"Reaction slows, causing economic loss and inconsistent product quality","R21,R22,R23,R24,R25"
+DEV:reactor_r0301|pressure|less,has_guideword,GW:less,Low pressure in reactor R0301,Less,"R21,R22,R23,R24,R25"
+DEV:reactor_r0301|pressure|less,prevented_by,SAF:backup_pump_p0301b,Low pressure in reactor R0301,Backup pump P0301B,R22
+DEV:reactor_r0301|pressure|less,prevented_by,SAF:low_level_alarm_lal_301_on_v0301_v0302,Low pressure in reactor R0301,Low-level alarm LAL-301 on V0301/V0302,R24
+DEV:reactor_r0301|pressure|less,prevented_by,SAF:low_pressure_alarm_pal_302,Low pressure in reactor R0301,Low pressure alarm PAL-302,"R21,R22,R23,R24,R25"
+DEV:reactor_r0301|pressure|less,recommends,SUG:add_flow_monitoring_to_detect_blockages_early,Low pressure in reactor R0301,Add flow monitoring to detect blockages early,R23
+DEV:reactor_r0301|pressure|less,recommends,SUG:add_interlock_to_stop_feed_if_low_level_detected_in_v0301_v0302,Low pressure in reactor R0301,Add interlock to stop feed if low level detected in V0301/V0302,R24
+DEV:reactor_r0301|pressure|less,recommends,SUG:add_low_pressure_interlock,Low pressure in reactor R0301,Add low pressure interlock,R21
+DEV:reactor_r0301|pressure|less,recommends,SUG:automate_switchover_to_p0301b_upon_detection_of_very_low_pressure,Low pressure in reactor R0301,Automate switchover to P0301B upon detection of very low pressure,R22
+DEV:reactor_r0301|pressure|less,recommends,SUG:regularly_inspect_and_maintain_reactor_r0301_to_prevent_leaks,Low pressure in reactor R0301,Regularly inspect and maintain reactor R0301 to prevent leaks,R25
+DEV:reactor_r0301|pressure|more,caused_by,CAU:sudden_increase_in_the_flow_rate_from_main_plant,High pressure in reactor R0301,Sudden increase in the flow rate from main plant,R19
+DEV:reactor_r0301|pressure|more,caused_by,CAU:unintended_blockage_from_the_downstream_pipeline,High pressure in reactor R0301,Unintended blockage from the downstream pipeline,R20
+DEV:reactor_r0301|pressure|more,caused_by,CAU:upstream_feed_control_valve_fv_301_has_malfunctioned_or_is_opened_excessively,High pressure in reactor R0301,Upstream feed control valve FV-301 has malfunctioned or is opened excessively,R18
+DEV:reactor_r0301|pressure|more,results_in,CON:safety_valve_sv_301_ruptures_halting_reaction_and_shutting_down_system,High pressure in reactor R0301,"Safety valve SV-301 ruptures, halting reaction and shutting down system","R18,R19,R20"
+DEV:reactor_r0301|pressure|more,has_guideword,GW:more,High pressure in reactor R0301,More,"R18,R19,R20"
+DEV:reactor_r0301|pressure|more,prevented_by,SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301,High pressure in reactor R0301,Safety valve SV-301 and rupture disk on reactor R0301,"R18,R19,R20"
+DEV:reactor_r0301|pressure|more,prevented_by,SAF:temperature_interlock_with_cooling_system_tic_301,High pressure in reactor R0301,Temperature interlock with cooling system (TIC-301),"R18,R19,R20"
+DEV:reactor_r0301|pressure|more,recommends,SUG:add_differential_pressure_monitoring_across_pipelines_to_detect_blockages,High pressure in reactor R0301,Add differential pressure monitoring across pipelines to detect blockages,R20
+DEV:reactor_r0301|pressure|more,recommends,SUG:add_high_pressure_interlock_to_shut_down_feed_or_activate_emergency_cooling,High pressure in reactor R0301,Add high pressure interlock to shut down feed or activate emergency cooling,"R18,R19"
+DEV:reactor_r0301|temperature|less,caused_by,CAU:blockage_or_leakage_of_the_upstream_pipeline,Low temperature in reactor R0301,Blockage or leakage of the upstream pipeline,R15
+DEV:reactor_r0301|temperature|less,caused_by,CAU:control_valve_fv_301_has_malfunctioned_or_is_closed,Low temperature in reactor R0301,Control valve FV-301 has malfunctioned or is closed,R13
+DEV:reactor_r0301|temperature|less,caused_by,CAU:feed_pump_p0301_has_malfunctioned,Low temperature in reactor R0301,Feed pump P0301 has malfunctioned,R14
+DEV:reactor_r0301|temperature|less,caused_by,CAU:heat_exchanger_e0302_has_malfunctioned,Low temperature in reactor R0301,Heat exchanger E0302 has malfunctioned,R17
+DEV:reactor_r0301|temperature|less,caused_by,CAU:leakage_from_the_upstream_equipment_v0301_v0302,Low temperature in reactor R0301,Leakage from the upstream equipment V0301/V0302,R16
+DEV:reactor_r0301|temperature|less,results_in,CON:reaction_slows_causing_economic_loss_and_inconsistent_product_quality,Low temperature in reactor R0301,"Reaction slows, causing economic loss and inconsistent product quality","R13,R14,R15,R16,R17"
+DEV:reactor_r0301|temperature|less,has_guideword,GW:less,Low temperature in reactor R0301,Less,"R13,R14,R15,R16,R17"
+DEV:reactor_r0301|temperature|less,prevented_by,SAF:backup_pump_p0301b,Low temperature in reactor R0301,Backup pump P0301B,R14
+DEV:reactor_r0301|temperature|less,prevented_by,SAF:low_level_alarm_lal_301_on_v0301_v0302,Low temperature in reactor R0301,Low-level alarm LAL-301 on V0301/V0302,R16
+DEV:reactor_r0301|temperature|less,prevented_by,SAF:low_temperature_alarm_tal_301,Low temperature in reactor R0301,Low temperature alarm TAL-301,"R13,R14,R15,R16,R17"
+DEV:reactor_r0301|temperature|less,prevented_by,SAF:temperature_control_system_on_e0302_tic_302,Low temperature in reactor R0301,Temperature control system on E0302 (TIC-302),R17
+DEV:reactor_r0301|temperature|less,recommends,SUG:add_flow_monitoring_to_detect_blockages_early,Low temperature in reactor R0301,Add flow monitoring to detect blockages early,R15
+DEV:reactor_r0301|temperature|less,recommends,SUG:add_interlock_to_adjust_reactor_conditions_if_e0302_malfunctions,Low temperature in reactor R0301,Add interlock to adjust reactor conditions if E0302 malfunctions,R17
+DEV:reactor_r0301|temperature|less,recommends,SUG:add_interlock_to_stop_feed_if_low_level_detected_in_v0301_v0302,Low temperature in reactor R0301,Add interlock to stop feed if low level detected in V0301/V0302,R16
+DEV:reactor_r0301|temperature|less,recommends,SUG:add_low_temperature_interlock_to_alert_operators_or_adjust_heating,Low temperature in reactor R0301,Add low temperature interlock to alert operators or adjust heating,R13
+DEV:reactor_r0301|temperature|less,recommends,SUG:automate_switchover_to_p0301b_upon_detection_of_very_low_temperature,Low temperature in reactor R0301,Automate switchover to P0301B upon detection of very low temperature,R14
+DEV:reactor_r0301|temperature|more,caused_by,CAU:sudden_increase_in_the_flow_rate_from_main_plant,High temperature in reactor R0301,Sudden increase in the flow rate from main plant,R12
+DEV:reactor_r0301|temperature|more,caused_by,CAU:upstream_feed_control_valve_fv_301_has_malfunctioned_or_is_opened_excessively,High temperature in reactor R0301,Upstream feed control valve FV-301 has malfunctioned or is opened excessively,R11
+DEV:reactor_r0301|temperature|more,results_in,CON:excessive_heat_from_exothermic_reaction_increases_explosion_risk,High temperature in reactor R0301,Excessive heat from exothermic reaction increases explosion risk,"R11,R12"
+DEV:reactor_r0301|temperature|more,results_in,CON:side_reactions_cause_coking,High temperature in reactor R0301,Side reactions cause coking,"R11,R12"
+DEV:reactor_r0301|temperature|more,has_guideword,GW:more,High temperature in reactor R0301,More,"R11,R12"
+DEV:reactor_r0301|temperature|more,prevented_by,SAF:high_temperature_alarm_tah_301,High temperature in reactor R0301,High temperature alarm TAH-301,"R11,R12"
+DEV:reactor_r0301|temperature|more,prevented_by,SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301,High temperature in reactor R0301,Safety valve SV-301 and rupture disk on reactor R0301,"R11,R12"
+DEV:reactor_r0301|temperature|more,recommends,SUG:add_a_temperature_interlock_with_cooling_system,High temperature in reactor R0301,Add a temperature interlock with cooling system,"R11,R12"
+EQ:reactor_r0301,has_parameter,PAR:reactor_r0301|gas_feed_flow,Reactor R0301,Gas Feed Flow,"R01,R02,R03,R04,R05,R06,R07,R08,R09,R10"
+EQ:reactor_r0301,has_parameter,PAR:reactor_r0301|pressure,Reactor R0301,Pressure,"R18,R19,R20,R21,R22,R23,R24,R25"
+EQ:reactor_r0301,has_parameter,PAR:reactor_r0301|temperature,Reactor R0301,Temperature,"R11,R12,R13,R14,R15,R16,R17"
+PAR:reactor_r0301|gas_feed_flow,has_deviation,DEV:reactor_r0301|gas_feed_flow|less,Gas Feed Flow,Low gas feed flow to reactor R0301,"R03,R04,R05,R06"
+PAR:reactor_r0301|gas_feed_flow,has_deviation,DEV:reactor_r0301|gas_feed_flow|more,Gas Feed Flow,High gas feed flow to reactor R0301,"R01,R02"
+PAR:reactor_r0301|gas_feed_flow,has_deviation,DEV:reactor_r0301|gas_feed_flow|none,Gas Feed Flow,No gas feed flow to reactor R0301,"R07,R08,R09,R10"
+PAR:reactor_r0301|pressure,has_deviation,DEV:reactor_r0301|pressure|less,Pressure,Low pressure in reactor R0301,"R21,R22,R23,R24,R25"
+PAR:reactor_r0301|pressure,has_deviation,DEV:reactor_r0301|pressure|more,Pressure,High pressure in reactor R0301,"R18,R19,R20"
+PAR:reactor_r0301|temperature,has_deviation,DEV:reactor_r0301|temperature|less,Temperature,Low temperature in reactor R0301,"R13,R14,R15,R16,R17"
+PAR:reactor_r0301|temperature,has_deviation,DEV:reactor_r0301|temperature|more,Temperature,High temperature in reactor R0301,"R11,R12"
+SAF:backup_pump_p0301b,related_to,EQ:p0301b,Backup pump P0301B,P0301B,"R04,R08,R14,R22"
+SAF:high_flow_alarm_fah_301,related_to,INST:fah_301,High flow alarm FAH-301,FAH-301,"R01,R02"
+SAF:high_temperature_alarm_tah_301,related_to,INST:tah_301,High temperature alarm TAH-301,TAH-301,"R11,R12"
+SAF:low_flow_alarm_fal_301,related_to,INST:fal_301,Low flow alarm FAL-301,FAL-301,"R03,R04,R05,R06,R07,R08,R09,R10"
+SAF:low_level_alarm_lal_301_on_v0301_v0302,related_to,EQ:v0301,Low-level alarm LAL-301 on V0301/V0302,V0301,"R06,R10,R16,R24"
+SAF:low_level_alarm_lal_301_on_v0301_v0302,related_to,EQ:v0302,Low-level alarm LAL-301 on V0301/V0302,V0302,"R06,R10,R16,R24"
+SAF:low_level_alarm_lal_301_on_v0301_v0302,related_to,INST:lal_301,Low-level alarm LAL-301 on V0301/V0302,LAL-301,"R06,R10,R16,R24"
+SAF:low_pressure_alarm_pal_302,related_to,INST:pal_302,Low pressure alarm PAL-302,PAL-302,"R21,R22,R23,R24,R25"
+SAF:low_temperature_alarm_tal_301,related_to,INST:tal_301,Low temperature alarm TAL-301,TAL-301,"R13,R14,R15,R16,R17"
+SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301,related_to,EQ:reactor_r0301,Safety valve SV-301 and rupture disk on reactor R0301,Reactor R0301,"R01,R02,R11,R12,R18,R19,R20"
+SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301,related_to,INST:sv_301,Safety valve SV-301 and rupture disk on reactor R0301,SV-301,"R01,R02,R11,R12,R18,R19,R20"
+SAF:temperature_control_system_on_e0302_tic_302,related_to,EQ:e0302,Temperature control system on E0302 (TIC-302),E0302,R17
+SAF:temperature_control_system_on_e0302_tic_302,related_to,INST:tic_302,Temperature control system on E0302 (TIC-302),TIC-302,R17
+SAF:temperature_interlock_with_cooling_system_tic_301,related_to,INST:tic_301,Temperature interlock with cooling system (TIC-301),TIC-301,"R18,R19,R20"

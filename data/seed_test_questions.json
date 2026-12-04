@@ -1,0 +1,10 @@
+[
+  {"qid": "Q01", "question": "What happens if the feed pump on reactor R0301 breaks down?", "type": "in_graph",
+   "expected_deviation_ids": ["DEV:reactor_r0301|gas_feed_flow|less", "DEV:reactor_r0301|temperature|less"],
+   "must_mention": ["reaction slows", "backup pump", "alarm"]},
+  {"qid": "Q02", "question": "What protects the reactor if the pressure gets too high?", "type": "in_graph",
+   "expected_deviation_ids": ["DEV:reactor_r0301|pressure|more"],
+   "must_mention": ["sv-301", "rupture disk", "tic-301"]},
+  {"qid": "Q03", "question": "What happens if the whole plant loses electrical power?", "type": "out_of_graph",
+   "expected_deviation_ids": [], "must_mention": []}
+]

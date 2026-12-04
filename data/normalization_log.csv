@@ -1,0 +1,8 @@
+field,as printed in paper,as stored in CSV,reason
+cause,FV-301 ... has malfunctioned and opened excessively (Temp More) / ... and is opened excessively (Pressure More),Upstream feed control valve FV-301 has malfunctioned or is opened excessively,"same event, three wordings"
+cause,Leakage from upstream equipment V0301/ V0302 (Flow Less),Leakage from the upstream equipment V0301/V0302,article and spacing only
+safeguard,Safety valve SV-301 and rupture disk (Flow/Temp rows),Safety valve SV-301 and rupture disk on reactor R0301,same device; Pressure rows name the reactor
+safeguard,Low-level alarms LAL-301 / LAL-301 on V0301 and V0302,Low-level alarm LAL-301 on V0301/V0302,same alarm
+safeguard,Temperature interlock with cooling system (TIC-301),Temperature interlock with cooling system (TIC-301),unchanged
+all,Unicode minus in tags (FV−301),ASCII hyphen (FV-301),so text search matches
+deviation,"(not in Table 10, which lists Parameter + Guide Word only)",e.g. 'Low gas feed flow to reactor R0301',written once per deviation for readability

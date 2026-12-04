@@ -1,0 +1,562 @@
+{
+ "directed": true,
+ "multigraph": false,
+ "graph": {},
+ "nodes": [
+  {
+   "type": "equipment",
+   "label": "Reactor R0301",
+   "id": "EQ:reactor_r0301"
+  },
+  {
+   "type": "parameter",
+   "label": "Gas Feed Flow",
+   "id": "PAR:reactor_r0301|gas_feed_flow"
+  },
+  {
+   "type": "guideword",
+   "label": "More",
+   "id": "GW:more"
+  },
+  {
+   "type": "deviation",
+   "label": "High gas feed flow to reactor R0301",
+   "id": "DEV:reactor_r0301|gas_feed_flow|more"
+  },
+  {
+   "type": "cause",
+   "label": "Upstream feed control valve FV-301 malfunctioned or opened excessively",
+   "id": "CAU:upstream_feed_control_valve_fv_301_malfunctioned_or_opened_excessively"
+  },
+  {
+   "type": "consequence",
+   "label": "Reaction rate accelerates, reactor temperature rises excessively, leading to potential explosion",
+   "id": "CON:reaction_rate_accelerates_reactor_temperature_rises_excessively_leading_to_potential_explosion"
+  },
+  {
+   "type": "safeguard",
+   "label": "Safety valve SV-301 and rupture disk",
+   "id": "SAF:safety_valve_sv_301_and_rupture_disk"
+  },
+  {
+   "type": "safeguard",
+   "label": "High flow alarm FAH-301",
+   "id": "SAF:high_flow_alarm_fah_301"
+  },
+  {
+   "type": "suggestion",
+   "label": "Add a high flow interlock to shut down feed if flow exceeds safe limits",
+   "id": "SUG:add_a_high_flow_interlock_to_shut_down_feed_if_flow_exceeds_safe_limits"
+  },
+  {
+   "type": "guideword",
+   "label": "Less",
+   "id": "GW:less"
+  },
+  {
+   "type": "deviation",
+   "label": "Low gas feed flow to reactor R0301",
+   "id": "DEV:reactor_r0301|gas_feed_flow|less"
+  },
+  {
+   "type": "cause",
+   "label": "Feed pump P0301 has malfunctioned",
+   "id": "CAU:feed_pump_p0301_has_malfunctioned"
+  },
+  {
+   "type": "consequence",
+   "label": "Reaction slows causing economic loss and inconsistent product quality",
+   "id": "CON:reaction_slows_causing_economic_loss_and_inconsistent_product_quality"
+  },
+  {
+   "type": "safeguard",
+   "label": "Backup pump P0301B",
+   "id": "SAF:backup_pump_p0301b"
+  },
+  {
+   "type": "safeguard",
+   "label": "Low flow alarm FAL-301",
+   "id": "SAF:low_flow_alarm_fal_301"
+  },
+  {
+   "type": "suggestion",
+   "label": "Automate switchover to backup pump P0301B upon detection of very low flow",
+   "id": "SUG:automate_switchover_to_backup_pump_p0301b_upon_detection_of_very_low_flow"
+  },
+  {
+   "type": "guideword",
+   "label": "None",
+   "id": "GW:none"
+  },
+  {
+   "type": "deviation",
+   "label": "No gas feed flow to reactor R0301",
+   "id": "DEV:reactor_r0301|gas_feed_flow|none"
+  },
+  {
+   "type": "cause",
+   "label": "Unintended closure of the control valve FV-301",
+   "id": "CAU:unintended_closure_of_the_control_valve_fv_301"
+  },
+  {
+   "type": "consequence",
+   "label": "Reaction stops causing economic loss and inconsistent product quality",
+   "id": "CON:reaction_stops_causing_economic_loss_and_inconsistent_product_quality"
+  },
+  {
+   "type": "suggestion",
+   "label": "Add a low flow interlock to alert operators",
+   "id": "SUG:add_a_low_flow_interlock_to_alert_operators"
+  },
+  {
+   "type": "parameter",
+   "label": "Temperature",
+   "id": "PAR:reactor_r0301|temperature"
+  },
+  {
+   "type": "deviation",
+   "label": "High temperature in reactor R0301",
+   "id": "DEV:reactor_r0301|temperature|more"
+  },
+  {
+   "type": "cause",
+   "label": "Sudden increase in the flow rate from main plant",
+   "id": "CAU:sudden_increase_in_the_flow_rate_from_main_plant"
+  },
+  {
+   "type": "consequence",
+   "label": "Excessive heat from exothermic reaction increases explosion risk",
+   "id": "CON:excessive_heat_from_exothermic_reaction_increases_explosion_risk"
+  },
+  {
+   "type": "consequence",
+   "label": "Side reactions cause coking",
+   "id": "CON:side_reactions_cause_coking"
+  },
+  {
+   "type": "safeguard",
+   "label": "High temperature alarm TAH-301",
+   "id": "SAF:high_temperature_alarm_tah_301"
+  },
+  {
+   "type": "suggestion",
+   "label": "Add a temperature interlock with cooling system",
+   "id": "SUG:add_a_temperature_interlock_with_cooling_system"
+  },
+  {
+   "type": "deviation",
+   "label": "Low temperature in reactor R0301",
+   "id": "DEV:reactor_r0301|temperature|less"
+  },
+  {
+   "type": "safeguard",
+   "label": "Low temperature alarm TAL-301",
+   "id": "SAF:low_temperature_alarm_tal_301"
+  },
+  {
+   "type": "suggestion",
+   "label": "Automate switchover to P0301B upon detection of very low temperature",
+   "id": "SUG:automate_switchover_to_p0301b_upon_detection_of_very_low_temperature"
+  },
+  {
+   "type": "parameter",
+   "label": "Pressure",
+   "id": "PAR:reactor_r0301|pressure"
+  },
+  {
+   "type": "deviation",
+   "label": "High pressure in reactor R0301",
+   "id": "DEV:reactor_r0301|pressure|more"
+  },
+  {
+   "type": "cause",
+   "label": "Unintended blockage from the downstream pipeline",
+   "id": "CAU:unintended_blockage_from_the_downstream_pipeline"
+  },
+  {
+   "type": "consequence",
+   "label": "Safety valve SV-301 ruptures, halting reaction and shutting down system",
+   "id": "CON:safety_valve_sv_301_ruptures_halting_reaction_and_shutting_down_system"
+  },
+  {
+   "type": "safeguard",
+   "label": "Temperature interlock with cooling system TIC-301",
+   "id": "SAF:temperature_interlock_with_cooling_system_tic_301"
+  },
+  {
+   "type": "safeguard",
+   "label": "Safety valve SV-301 and rupture disk on reactor R0301",
+   "id": "SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301"
+  },
+  {
+   "type": "suggestion",
+   "label": "Add differential pressure monitoring across pipelines to detect blockages",
+   "id": "SUG:add_differential_pressure_monitoring_across_pipelines_to_detect_blockages"
+  }
+ ],
+ "links": [
+  {
+   "relation": "has_parameter",
+   "rows": [
+    "S01",
+    "S02",
+    "S03"
+   ],
+   "source": "EQ:reactor_r0301",
+   "target": "PAR:reactor_r0301|gas_feed_flow"
+  },
+  {
+   "relation": "has_parameter",
+   "rows": [
+    "S04",
+    "S05"
+   ],
+   "source": "EQ:reactor_r0301",
+   "target": "PAR:reactor_r0301|temperature"
+  },
+  {
+   "relation": "has_parameter",
+   "rows": [
+    "S06"
+   ],
+   "source": "EQ:reactor_r0301",
+   "target": "PAR:reactor_r0301|pressure"
+  },
+  {
+   "relation": "has_deviation",
+   "rows": [
+    "S01"
+   ],
+   "source": "PAR:reactor_r0301|gas_feed_flow",
+   "target": "DEV:reactor_r0301|gas_feed_flow|more"
+  },
+  {
+   "relation": "has_deviation",
+   "rows": [
+    "S02"
+   ],
+   "source": "PAR:reactor_r0301|gas_feed_flow",
+   "target": "DEV:reactor_r0301|gas_feed_flow|less"
+  },
+  {
+   "relation": "has_deviation",
+   "rows": [
+    "S03"
+   ],
+   "source": "PAR:reactor_r0301|gas_feed_flow",
+   "target": "DEV:reactor_r0301|gas_feed_flow|none"
+  },
+  {
+   "relation": "has_guideword",
+   "rows": [
+    "S01"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|more",
+   "target": "GW:more"
+  },
+  {
+   "relation": "caused_by",
+   "rows": [
+    "S01"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|more",
+   "target": "CAU:upstream_feed_control_valve_fv_301_malfunctioned_or_opened_excessively"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S01"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|more",
+   "target": "CON:reaction_rate_accelerates_reactor_temperature_rises_excessively_leading_to_potential_explosion"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S01"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|more",
+   "target": "SAF:safety_valve_sv_301_and_rupture_disk"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S01"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|more",
+   "target": "SAF:high_flow_alarm_fah_301"
+  },
+  {
+   "relation": "recommends",
+   "rows": [
+    "S01"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|more",
+   "target": "SUG:add_a_high_flow_interlock_to_shut_down_feed_if_flow_exceeds_safe_limits"
+  },
+  {
+   "relation": "has_guideword",
+   "rows": [
+    "S02"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|less",
+   "target": "GW:less"
+  },
+  {
+   "relation": "caused_by",
+   "rows": [
+    "S02"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|less",
+   "target": "CAU:feed_pump_p0301_has_malfunctioned"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S02"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|less",
+   "target": "CON:reaction_slows_causing_economic_loss_and_inconsistent_product_quality"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S02"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|less",
+   "target": "SAF:backup_pump_p0301b"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S02"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|less",
+   "target": "SAF:low_flow_alarm_fal_301"
+  },
+  {
+   "relation": "recommends",
+   "rows": [
+    "S02"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|less",
+   "target": "SUG:automate_switchover_to_backup_pump_p0301b_upon_detection_of_very_low_flow"
+  },
+  {
+   "relation": "has_guideword",
+   "rows": [
+    "S03"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|none",
+   "target": "GW:none"
+  },
+  {
+   "relation": "caused_by",
+   "rows": [
+    "S03"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|none",
+   "target": "CAU:unintended_closure_of_the_control_valve_fv_301"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S03"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|none",
+   "target": "CON:reaction_stops_causing_economic_loss_and_inconsistent_product_quality"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S03"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|none",
+   "target": "SAF:low_flow_alarm_fal_301"
+  },
+  {
+   "relation": "recommends",
+   "rows": [
+    "S03"
+   ],
+   "source": "DEV:reactor_r0301|gas_feed_flow|none",
+   "target": "SUG:add_a_low_flow_interlock_to_alert_operators"
+  },
+  {
+   "relation": "has_deviation",
+   "rows": [
+    "S04"
+   ],
+   "source": "PAR:reactor_r0301|temperature",
+   "target": "DEV:reactor_r0301|temperature|more"
+  },
+  {
+   "relation": "has_deviation",
+   "rows": [
+    "S05"
+   ],
+   "source": "PAR:reactor_r0301|temperature",
+   "target": "DEV:reactor_r0301|temperature|less"
+  },
+  {
+   "relation": "has_guideword",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "GW:more"
+  },
+  {
+   "relation": "caused_by",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "CAU:sudden_increase_in_the_flow_rate_from_main_plant"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "CON:excessive_heat_from_exothermic_reaction_increases_explosion_risk"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "CON:side_reactions_cause_coking"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "SAF:safety_valve_sv_301_and_rupture_disk"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "SAF:high_temperature_alarm_tah_301"
+  },
+  {
+   "relation": "recommends",
+   "rows": [
+    "S04"
+   ],
+   "source": "DEV:reactor_r0301|temperature|more",
+   "target": "SUG:add_a_temperature_interlock_with_cooling_system"
+  },
+  {
+   "relation": "has_guideword",
+   "rows": [
+    "S05"
+   ],
+   "source": "DEV:reactor_r0301|temperature|less",
+   "target": "GW:less"
+  },
+  {
+   "relation": "caused_by",
+   "rows": [
+    "S05"
+   ],
+   "source": "DEV:reactor_r0301|temperature|less",
+   "target": "CAU:feed_pump_p0301_has_malfunctioned"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S05"
+   ],
+   "source": "DEV:reactor_r0301|temperature|less",
+   "target": "CON:reaction_slows_causing_economic_loss_and_inconsistent_product_quality"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S05"
+   ],
+   "source": "DEV:reactor_r0301|temperature|less",
+   "target": "SAF:backup_pump_p0301b"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S05"
+   ],
+   "source": "DEV:reactor_r0301|temperature|less",
+   "target": "SAF:low_temperature_alarm_tal_301"
+  },
+  {
+   "relation": "recommends",
+   "rows": [
+    "S05"
+   ],
+   "source": "DEV:reactor_r0301|temperature|less",
+   "target": "SUG:automate_switchover_to_p0301b_upon_detection_of_very_low_temperature"
+  },
+  {
+   "relation": "has_deviation",
+   "rows": [
+    "S06"
+   ],
+   "source": "PAR:reactor_r0301|pressure",
+   "target": "DEV:reactor_r0301|pressure|more"
+  },
+  {
+   "relation": "has_guideword",
+   "rows": [
+    "S06"
+   ],
+   "source": "DEV:reactor_r0301|pressure|more",
+   "target": "GW:more"
+  },
+  {
+   "relation": "caused_by",
+   "rows": [
+    "S06"
+   ],
+   "source": "DEV:reactor_r0301|pressure|more",
+   "target": "CAU:unintended_blockage_from_the_downstream_pipeline"
+  },
+  {
+   "relation": "results_in",
+   "rows": [
+    "S06"
+   ],
+   "source": "DEV:reactor_r0301|pressure|more",
+   "target": "CON:safety_valve_sv_301_ruptures_halting_reaction_and_shutting_down_system"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S06"
+   ],
+   "source": "DEV:reactor_r0301|pressure|more",
+   "target": "SAF:temperature_interlock_with_cooling_system_tic_301"
+  },
+  {
+   "relation": "prevented_by",
+   "rows": [
+    "S06"
+   ],
+   "source": "DEV:reactor_r0301|pressure|more",
+   "target": "SAF:safety_valve_sv_301_and_rupture_disk_on_reactor_r0301"
+  },
+  {
+   "relation": "recommends",
+   "rows": [
+    "S06"
+   ],
+   "source": "DEV:reactor_r0301|pressure|more",
+   "target": "SUG:add_differential_pressure_monitoring_across_pipelines_to_detect_blockages"
+  }
+ ]
+}
